@@ -1,0 +1,12 @@
+{
+  "brand": "HTF Adaptive DCA Signals",
+  "tagline": "every signal: liquidity sweep + DCA on HTF levels",
+  "period_label": "LAST 24H",
+  "leverage": 5,
+  "trade_note": "Live Bybit account · fees included",
+  "cta_title": ["HTF Adaptive", "DCA Signals"],
+  "cta": [["📡", "Live signals on Telegram"], ["🤝", "Copy trading on Bybit"], ["🔗", "Link in bio"]],
+  "disclaimer": "Not financial advice. Crypto trading is risky.",
+  "caption_tail": "Live Bybit account, fees included. Signals + copy trading: link in bio. NFA",
+  "hashtags": "#crypto #bybit #copytrading #tradingsignals"
+}

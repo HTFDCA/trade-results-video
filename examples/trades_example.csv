@@ -1,0 +1,2 @@
+open_time,close_time,symbol,side,entries,exit,roi_pct,balance_pct,stop,e1_market
+2026-12-04 12:40,2026-12-04 12:48,SOONUSDT,short,0.2452;0.246563801;0.2498235654;0.2541963706;0.2607516036,0.2408,8.38,0.39,0.263712,true
