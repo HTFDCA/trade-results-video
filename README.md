@@ -65,6 +65,19 @@ Also see our [DCA backtester skill](https://github.com/HTFDCA/dca-backtester).
 
 The Cornix and Bybit links are referral links; using them costs you nothing extra.
 
+## Support this project
+
+Free and open source. If it saves you time, you can support further development with USDT:
+
+| Network | Address |
+|---|---|
+| BNB Smart Chain (BEP20) | `0x3824A8920199CB059a22297bfCFeDd555df093cb` |
+| Ethereum (ERC20) | `0x3824A8920199CB059a22297bfCFeDd555df093cb` |
+| Tron (TRC20) | `TYzVA6S7F8kUnPsQj8kebYcSc1nRobqQwB` |
+
+Send **USDT only**, and only on the network shown next to the address. Coins sent on another network may be lost.
+Starring the repository and sharing it helps too.
+
 ## Disclaimer
 
 Not financial advice. Show your losing trades too — a results video that hides losses misleads viewers.
