@@ -57,7 +57,9 @@ remove it with `--no-credit`.
 ## Who made this
 
 Made by **HTF Adaptive DCA Signals** — our daily results video is produced with this exact code.
-Also see our [DCA backtester skill](https://github.com/HTFDCA/dca-backtester).
+Also see our [DCA backtester](https://github.com/HTFDCA/dca-backtester),
+[Cornix signal builder](https://github.com/HTFDCA/cornix-signal-builder) and
+[AI Cornix autotrader](https://github.com/HTFDCA/ai-cornix-autotrader) skills.
 
 - Telegram channel: https://t.me/freesignalsch
 - Auto-trade the signals with Cornix: https://dashboard.cornix.io/register/E2B9CD75
